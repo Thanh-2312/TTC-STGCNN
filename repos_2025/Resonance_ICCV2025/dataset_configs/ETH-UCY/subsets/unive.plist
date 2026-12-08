@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>annpath</key>
+	<string>./dataset_processed/ETH-UCY/unive/ann.csv</string>
+	<key>dataset</key>
+	<string>ETH-UCY</string>
+	<key>matrix</key>
+	<array>
+		<real>-41.1428</real>
+		<integer>576</integer>
+		<integer>48</integer>
+		<integer>0</integer>
+	</array>
+	<key>name</key>
+	<string>unive</string>
+	<key>order</key>
+	<array>
+		<integer>0</integer>
+		<integer>1</integer>
+	</array>
+	<key>other_files</key>
+	<dict>
+		<key>rgb_image</key>
+		<string>./dataset_processed/ETH-UCY/unive/ref.png</string>
+		<key>segmentation_image</key>
+		<string>./dataset_processed/ETH-UCY/unive/seg.png</string>
+	</dict>
+	<key>paras</key>
+	<array>
+		<integer>10</integer>
+		<integer>25</integer>
+	</array>
+	<key>video_path</key>
+	<string>./videos/students003.mp4</string>
+</dict>
+</plist>

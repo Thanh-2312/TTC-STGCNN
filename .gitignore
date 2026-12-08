@@ -71,6 +71,8 @@ kaggle/pending_push/
 # Colab bundles (data copies) and downloaded Colab results
 colab/bundle/
 kaggle/colab_in/
+/repos_2025/Resonance_ICCV2025/weights/
+/repos_2025/MoFlow_CVPR2025/pretrained_hf/
 
 # public release folder (its own git repository)
 order-invariance-audit/

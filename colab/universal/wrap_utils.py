@@ -71,8 +71,8 @@ def ttc_osc_costs(samples, last_obs, r_col=0.2, r_soc=0.4, dt=0.4, k_e=1.5, tau0
     M = N * K
     Y = s.permute(2, 1, 0, 3).reshape(T, M, 2)  # T, N*K, 2
     prev0 = lo[:, None, :].expand(N, K, 2).reshape(M, 2)
-    min_d = torch.full((M, M), float('inf'), dtype=torch.float64)
-    e_acc = torch.zeros((M, M), dtype=torch.float64)
+    min_d = torch.full((M, M), float('inf'), dtype=torch.float64, device=s.device)
+    e_acc = torch.zeros((M, M), dtype=torch.float64, device=s.device)
     rsq = r_soc ** 2
     floor = math.tanh(k_e / ((tau_max * dt) ** 2 + eps) * math.exp(-tau_max * dt / tau0))
 
